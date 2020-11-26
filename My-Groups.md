@@ -1,0 +1,1 @@
+[[My Groups]] is a section located in your [[Feed]] that lists [[Groups]] that you have joined.
