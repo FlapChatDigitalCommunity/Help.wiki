@@ -1,5 +1,5 @@
-# For more information on our [[Community Standards]] please visit:
+# To Contact FlapChat's Admin Team please visit:
 
-[FlapChat Community Standards](https://flapchat.io/page/Community-Standards)
+[FlapChat Contact Page](https://flapchat.io/page/contact)
 
 This link is found on FlapChat's [[Bottom Links]].
