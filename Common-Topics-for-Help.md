@@ -54,3 +54,15 @@
 * [[Create a new Profile]]
 * [[Switching Profiles]]
 
+# Bookmarks
+* [[My Bookmarks]]
+
+# Bottom Links
+* [[About FlapChat]]
+* [[Community Standards]]
+* [[Terms]]
+* [[Privacy]]
+* [[Team Members]]
+* [[Contact FlapChat]]
+
+
