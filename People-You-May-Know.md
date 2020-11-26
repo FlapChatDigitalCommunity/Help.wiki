@@ -1,0 +1,1 @@
+People you may know are available from your [[Feed]] and suggests members that you may know.  These suggestions are ideal candidates for sending a [[Friend Request]].
