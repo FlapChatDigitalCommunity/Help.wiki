@@ -1,5 +1,5 @@
-# For more information on our [[Community Standards]] please visit:
+# For more information on our [[Team Members]] please visit:
 
-[FlapChat Community Standards](https://flapchat.io/page/Community-Standards)
+[FlapChat Team Members](https://flapchat.io/page/partners-home)
 
 This link is found on FlapChat's [[Bottom Links]].
