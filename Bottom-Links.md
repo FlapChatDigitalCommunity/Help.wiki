@@ -5,3 +5,4 @@
 * [[Privacy]]
 * [[Team Members]]
 * [[Contact FlapChat]]
+* [[Advertise on FlapChat]]
