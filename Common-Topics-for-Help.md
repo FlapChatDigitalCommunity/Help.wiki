@@ -30,11 +30,15 @@
 * [[Android]]
 * [[Apple]]
 
-# The + [[Add Button]]
+# The + Add Button
+* [[Adding Content]] to FlapChat
 
-# FlapChat [[Messenger]]
+# FlapChat Messenger
+* [[Messenger Help]]
 
-# [[Notification Bell]]
+# Notifications
+* [[Notification Bell]]
+* [[Managing Notifcations]]
 
 # User's Profile Menu
 * [[Dash]]
