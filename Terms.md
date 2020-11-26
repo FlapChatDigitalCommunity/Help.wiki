@@ -1,5 +1,5 @@
-# For more information on our [[Community Standards]] please visit:
+# For more information on our [[Terms]] please visit:
 
-[FlapChat Community Standards](https://flapchat.io/page/Community-Standards)
+[FlapChat Terms](https://flapchat.io/page/terms)
 
 This link is found on FlapChat's [[Bottom Links]].
