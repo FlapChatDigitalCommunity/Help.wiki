@@ -9,7 +9,7 @@ Share your music, podcast, speech, or other audio files with users on FlapChat.
 # How do I use it?
 
 * To listen: Click [[Things to Do]] and then Select FlapAudio.
-* To add: Click [[Add Content]] and then Select FlapAudio.
+* To add: Click [[Adding Content]] and then Select FlapAudio.
 
 ## Cross-Links
 
