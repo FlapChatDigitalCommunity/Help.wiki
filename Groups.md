@@ -1,10 +1,10 @@
-#What are [[Groups]]?
+# What are [[Groups]]?
 [[Groups]] are segregated areas of FlapChat that allow users with similar interests to share information, [[FlapPix]], [[FlapVids]], [[FlapAudio]], [[Discussions]], and virtually all types of information and media within the context of the [[Group]] Members.
 
-#Who can create [[Groups]]?
+# Who can create [[Groups]]?
 Any member of FlapChat may create a group and administer the group according to the group's established requirements in accordance with FlapChat's [[Community Standards]].
 
-#Group Types
+# Group Types
 Groups may be Open, Closed, or Secret.
 
 ## Open Groups
