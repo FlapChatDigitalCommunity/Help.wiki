@@ -57,7 +57,7 @@
 # Bookmarks
 * [[My Bookmarks]]
 
-# Bottom Links
+# [[Bottom Links]]
 * [[About FlapChat]]
 * [[Community Standards]]
 * [[Terms]]
