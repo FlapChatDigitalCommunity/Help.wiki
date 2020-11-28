@@ -1,6 +1,6 @@
 # What is it?
 
-[[Organizations]] are businesses, groups, and similar type entities that have created a profile on FlapChat.  Users can create up to 10 profiles including a combination of [[People]] and [[Organizations]].  Each profile acts as a unique sub-account of the user's main account and has its own profile page.
+[[Organizations]] are businesses, groups, and similar type entities that have created a profile on FlapChat.  Users can create up to 10 profiles including a combination of [[People Profiles]] and [[Organizations]].  Each profile acts as a unique sub-account of the user's main account and has its own profile page.
 
 Organizations are similar to [[Groups]] but different in a few key ways:
 
@@ -28,5 +28,5 @@ Create a place for your business, group, or similar type entity on FlapChat.
 
 ## Cross-Links
 
-* [[People]]
+* [[People Profiles]]
 * [[User Icon]]
