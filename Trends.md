@@ -1,9 +1,25 @@
-# What are Trends?
+# What is it?
+
 [[Trends]] are dynamically created by Users when they use the #hashtag markup.
 
-# Following Trends
-Users can Follow [[Trends]] by Clicking on [[Things to Do]] and then [[Trends]].  A list of active #hashtags are displayed.  Users may then select those [[Trends]] they find interesting and Follow the trend.
+# Why is it important?
 
-# Using #hashtags
+Post your free classified ad on FlapChat.
 
-The #hashtag markup can be used nearly universally within FlapChat to create a topical database of popular trends.
+# How do I use it?
+
+* To read: Click [[Things to Do]] and then click [[Trends]].
+* To add: Use the #hastag markup to create a trend in any post, discussion, or feed update. 
+ The #hashtag markup can be used nearly universally within FlapChat to create a topical database of popular trends.
+
+# Menu Options from [[Trends]]
+
+* [[New Trends]]
+* [[Top Trends]]
+* [[Top Level Trends]]
+* [[Search Trends]]
+
+## Cross-Links
+
+* [[Discussions]]
+* [[Feed]]
