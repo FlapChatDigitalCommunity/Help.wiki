@@ -1,15 +1,24 @@
 # What is it?
 
-[[Classified Ads]] is FlapChat's take on Craigslist. You can list any type of classified ad, for free, right on FlapChat.
+[[Classified Ads]] is our take on the Craigslist ad system.  You can post, for free, classified ads using one of the dozens of pre-defined categories.
 
 # Why is it important?
 
-Post your classified ad on your unified site using one of the dozens of pre-defined categories.
+Post your free classified ad on FlapChat.
 
 # How do I use it?
 
-* To listen: Click [[Classified Ads]] and then Select FlapAudio.
-* To add: Click [[Classified Ads]] and then Select FlapAudio.
+* To read: Click [[Things to Do]] and then click [[Classified Ads]].
+* To add: Click + for [[Adding Content]], then Classified Ad.
+
+# Menu Options from [[Classified Ads]]
+
+* [[Latest Ads]]
+* [[Popular Ads]]
+* [[Categories]]
+* [[Search]]
+* [[Manage]]
+* [[Create Ad]]
 
 ## Cross-Links
 
