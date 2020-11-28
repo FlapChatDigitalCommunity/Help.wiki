@@ -11,6 +11,17 @@ Free your soul by posting your Confession anonymously.
 * To read: Click [[Things to Do]] and then click [[True Confessions]].
 * To add: Click + for [[Adding Content]], then Confession.
 
+# Menu Options from [[True Confessions]]
+
+* [[Latest Confessions]]
+* [[Popular Confessions]]
+* [[Top Confessions]]
+* [[Favorite Confessions]]
+* [[Featured Confessions]]
+* [[Search Confessions]]
+* [[Manage Confessions]]
+* [[Post a new Confession]]
+
 ## Cross-Links
 
 * [[Discussions]]
